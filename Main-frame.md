@@ -1,0 +1,23 @@
+This main par of this program will be seen in the main frmae. This one looks like this:
+
+![Main frame](https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/wiki/frame1.png)
+
+There is two major parts:
+* The top part where the quest is displayed
+* The bottom parts where you have some controls
+
+## Quest display
+
+For the quest display, each color represent an action to do with its possible subactions. When the quest just started, you will see only the first action you have to do, and the rest will appear when you complete each step.
+
+To mark an action as done there is two ways:
+* Change the state of it manually by clicking on its icon:
+  * Done status: <img src="https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/src/main/resources/jfx/images/done.png" alt="Done icon" width="16">
+  * Not done status: <img src="https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/src/main/resources/jfx/images/not_done.png" alt="Not done icon" width="16">
+* Use the event frame as described [here](https://github.com/MrCraftCod/Quest-Generator/wiki/Event-frame).
+
+## Commands
+The lower parts can be used to manipulate a bit the displayed data:
+* `Events` will bring you the [event frame](https://github.com/MrCraftCod/Quest-Generator/wiki/Event-frame) to simulate game events.
+* `Reload quest` will generate a new quest and show it in the frame.
+* `Export` will export the current displayed quest as a picture in the same folder as the JAR file.
