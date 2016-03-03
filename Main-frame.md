@@ -16,6 +16,10 @@ To mark an action as done there is two ways:
   * Not done status: <img src="https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/src/main/resources/jfx/images/not_done.png" alt="Not done icon" width="16">
 * Use the event frame as described [here](https://github.com/MrCraftCod/Quest-Generator/wiki/Event-frame).
 
+Further more you can see arrows next to some actions. Those are simply used to hide a block or not:
+* <img src="https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/src/main/resources/jfx/images/opened.png" alt="Not done icon" width="16"> shows an opened action.
+* <img src="https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/src/main/resources/jfx/images/closed.png" alt="Not done icon" width="16"> shows a closed action.
+
 ## Commands
 The lower parts can be used to manipulate a bit the displayed data:
 * `Events` will bring you the [event frame](https://github.com/MrCraftCod/Quest-Generator/wiki/Event-frame) to simulate game events.
