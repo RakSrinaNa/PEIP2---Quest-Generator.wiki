@@ -2,6 +2,10 @@ Every element that can be used as an objective for an action is defined in [`str
 
 ***
 
+To load an external XML file, simply put a file named the same as the original one in the same folder as the JAR.
+
+***
+
 This file got two principal objects:
 * category: represents a category, it can't be picked to be used in an action but is used to set a path for elements.
 * element: represents an element.
