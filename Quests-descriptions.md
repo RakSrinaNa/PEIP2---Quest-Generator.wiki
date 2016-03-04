@@ -2,4 +2,8 @@ Every sentence used to describe a strategy is defined in [`QuestSentences.proper
 
 ***
 
+To load an external properties file, simply put a file named the same as the original one in the same folder as the JAR.
+
+***
+
 Each one can be changed as you want.
