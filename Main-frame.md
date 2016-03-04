@@ -32,6 +32,7 @@ The lower parts can be used to manipulate a bit the displayed data:
 * `CTRL+D` will switch debug mode ON/OFF, allowing to display more informations.
 * `CTRL+P` will switch the presentation mode ON/OFF.
 * `CTRL+R` will generate a new quest.
+* `CTRL+S` will export the quest.
 * `CTRL+E` will bring you the event frame.
 
 ## Arguments
