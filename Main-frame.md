@@ -36,5 +36,13 @@ The lower parts can be used to manipulate a bit the displayed data:
 * `CTRL+E` will bring you the event frame.
 
 ## Arguments
+
 * `--debug` will turn debug mode on at start.
 * `--dev` will turn off the presentation mode at start.
+
+## Exports
+
+Exports will be saved in the same directory as the JAR file. You can export it in three formats:
+* PNG (will only capture the current view)
+* XML
+* RAW (text file)
