@@ -25,3 +25,12 @@ The lower parts can be used to manipulate a bit the displayed data:
 * `Events` will bring you the [event frame](https://github.com/MrCraftCod/Quest-Generator/wiki/Event-frame) to simulate game events.
 * `Reload quest` will generate a new quest and show it in the frame.
 * `Export` will export the current displayed quest as a picture in the same folder as the JAR file.
+
+## Keyboard commands
+
+* `CTRL+D` will switch debug mode ON/OFF, allowing to display more informations.
+* `CTRL+P` will switch the presentation mode ON/OFF.
+
+## Arguments
+* `--debug` will turn debug mode on at start.
+* `--dev` will turn off the presentation mode at start.
