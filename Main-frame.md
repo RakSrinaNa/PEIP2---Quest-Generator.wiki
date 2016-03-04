@@ -2,9 +2,10 @@ This main par of this program will be seen in the main frmae. This one looks lik
 
 ![Main frame](https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/wiki/frame1.png)
 
-There is two major parts:
-* The top part where the quest is displayed
-* The bottom parts where you have some controls
+There is three major parts:
+* The top bar where some commands are present.
+* The top part where the quest is displayed.
+* The bottom parts where you have a button.
 
 ## Quest display
 
@@ -22,7 +23,7 @@ Further more you can see arrows next to some actions. Those are simply used to h
 
 ## Commands
 The lower parts can be used to manipulate a bit the displayed data:
-* `Events` will bring you the [event frame](https://github.com/MrCraftCod/Quest-Generator/wiki/Event-frame) to simulate game events.
+* `Events frame` will bring you the [event frame](https://github.com/MrCraftCod/Quest-Generator/wiki/Event-frame) to simulate game events.
 * `Reload quest` will generate a new quest and show it in the frame.
 * `Export` will export the current displayed quest as a picture in the same folder as the JAR file.
 
@@ -30,6 +31,8 @@ The lower parts can be used to manipulate a bit the displayed data:
 
 * `CTRL+D` will switch debug mode ON/OFF, allowing to display more informations.
 * `CTRL+P` will switch the presentation mode ON/OFF.
+* `CTRL+R` will generate a new quest.
+* `CTRL+E` will bring you the event frame.
 
 ## Arguments
 * `--debug` will turn debug mode on at start.
