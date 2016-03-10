@@ -1,5 +1,9 @@
 This program not only provide the ability to generate quests. It also have an API that you can use to get informations on the quest and mark actions done.
 
+To generate a Quest you'd have to use the class `fr.polytech.di.questgenerator.QuestGenerator` class or use `fr.polytech.di.questgenerator.enums.Stretegies.createQuest(?)` method.
+
+The `fr.polytech.di.questgenerator.QuestGenerator` class also allows you to define the max depth used to generate the quests with the method `setMaxDepth`. You can also set the debug value with `setDebug`.
+
 ## [QuestListener](https://github.com/MrCraftCod/Quest-Generator/blob/master/src/main/java/fr/polytech/di/questgenerator/interfaces/QuestListener.java)
 
 This interface is made to help you track the actions/quests that have been done by the user. It contains two methods:
