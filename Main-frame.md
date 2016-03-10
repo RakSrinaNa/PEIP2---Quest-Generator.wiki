@@ -48,3 +48,4 @@ Exports will be saved in the same directory as the JAR file. You can export it i
 * PNG (will only capture the current view)
 * XML
 * RAW (text file)
+* ACTIONS (text file with only the types of actions to do)
