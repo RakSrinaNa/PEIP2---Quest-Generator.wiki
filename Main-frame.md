@@ -4,8 +4,8 @@ This main par of this program will be seen in the main frmae. This one looks lik
 
 There is three major parts:
 * The top bar where some commands are present.
-* The top part where the quest is displayed.
-* The bottom parts where you have a button.
+* The top part contains some controls.
+* The bottom parts is where the quest is displayed.
 
 ## Quest display
 
@@ -21,13 +21,17 @@ Further more you can see arrows next to some actions. Those are simply used to h
 * <img src="https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/src/main/resources/jfx/images/opened.png" alt="Not done icon" width="16"> shows an opened action.
 * <img src="https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/src/main/resources/jfx/images/closed.png" alt="Not done icon" width="16"> shows a closed action.
 
-## Commands
+## MenuBar
 The lower parts can be used to manipulate a bit the displayed data:
 * `Events frame` will bring you the [event frame](https://github.com/MrCraftCod/Quest-Generator/wiki/Event-frame) to simulate game events.
 * `Reload quest` will generate a new quest and show it in the frame.
 * `Export` will export the current displayed quest as a picture in the same folder as the JAR file.
 * `Switch presentation mode` will change the presentation mode. Printing all the quest or only the actions done with the one need to be done.
 * `Switch debug mode` will activate or not further informations on an action including its ActionExecutor class, objectives paths...
+
+##Commands
+* The slider allow you to change the value of the maximum depth when generation a quest. You'll have to generate a new quest to see its effects.
+* The `Reload quest` button will generate a new quest and show it in the frame.
 
 ## Keyboard commands
 
