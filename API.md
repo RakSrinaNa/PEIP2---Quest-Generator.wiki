@@ -53,7 +53,10 @@ Quest quest = Strategies.KNOWLEDGE_INTERVIEW.createQuest(); //Generate the speci
 ```
 
 Sending events to the quest:
-> TODO
+```java
+Quest quest = QuestGenerator.createNewRandomQuest();
+quest.gotoEvent(DataHandler.getElement("pnj/being/human", "Aerys"));
+```
 
 Getting completion events:
 > TODO
