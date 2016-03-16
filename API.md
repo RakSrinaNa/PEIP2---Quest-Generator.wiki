@@ -43,3 +43,13 @@ Here's a list of those methods:
 Each parameter is a `XMLStringObjectiveElement` that represent an element from the [XML objective values](https://github.com/MrCraftCod/Quest-Generator/wiki/Objectives-values)
 
 Those methods return a boolean indicating if an action as been marked as done or not.
+
+## Code exemples
+Generating a quest:
+> TODO
+
+Sending events to the quest:
+> TODO
+
+Getting completion events:
+> TODO
