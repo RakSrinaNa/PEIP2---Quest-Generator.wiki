@@ -46,9 +46,11 @@ Those methods return a boolean indicating if an action as been marked as done or
 
 ## Code exemples
 Generating a quest:
-`Quest quest = QuestGenerator.createNewRandomQuest(); //Generate a random quest
+```java
+Quest quest = QuestGenerator.createNewRandomQuest(); //Generate a random quest
 Quest quest = QuestGenerator.createByMotivation(Motivations.CONQUEST); //Generate a quest within the specified motivation
-Quest quest = Strategies.KNOWLEDGE_INTERVIEW.createQuest(); //Generate the specified quest`
+Quest quest = Strategies.KNOWLEDGE_INTERVIEW.createQuest(); //Generate the specified quest
+```
 
 Sending events to the quest:
 > TODO
