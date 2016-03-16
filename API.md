@@ -59,4 +59,20 @@ quest.gotoEvent(DataHandler.getElement("pnj/being/human", "Aerys"));
 ```
 
 Getting completion events:
-> TODO
+```java
+Quest quest = QuestGenerator.createNewRandomQuest();
+quest.addQuestListener(new QuestListener()
+{
+	@Override
+	public void actionDone(Action action)
+	{
+		System.out.println("Action completed: " + action);
+	}
+
+	@Override
+	public void questDone(Quest quest)
+	{
+		System.out.println("Quest completed: " + quest);
+	}
+});
+```
