@@ -1,6 +1,6 @@
 This main par of this program will be seen in the main frmae. This one looks like this:
 
-![Main frame](https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/wiki/frame1.png)
+![Main frame](https://raw.githubusercontent.com/RakSrinaNa/PEIP2---Quest-Generator/master/wiki/frame1.png)
 
 There is three major parts:
 * The top bar where some commands are present.
@@ -13,17 +13,17 @@ For the quest display, each color represent an action to do with its possible su
 
 To mark an action as done there is two ways:
 * Change the state of it manually by clicking on its icon:
-  * Done status: <img src="https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/src/main/resources/jfx/images/done.png" alt="Done icon" width="16">
-  * Not done status: <img src="https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/src/main/resources/jfx/images/not_done.png" alt="Not done icon" width="16">
-* Use the event frame as described [here](https://github.com/MrCraftCod/Quest-Generator/wiki/Event-frame).
+  * Done status: <img src="https://raw.githubusercontent.com/RakSrinaNa/PEIP2---Quest-Generator/master/src/main/resources/jfx/images/done.png" alt="Done icon" width="16">
+  * Not done status: <img src="https://raw.githubusercontent.com/RakSrinaNa/PEIP2---Quest-Generator/master/src/main/resources/jfx/images/not_done.png" alt="Not done icon" width="16">
+* Use the event frame as described [here](https://github.com/RakSrinaNa/PEIP2---Quest-Generator/wiki/Event-frame).
 
 Further more you can see arrows next to some actions. Those are simply used to hide a block or not:
-* <img src="https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/src/main/resources/jfx/images/opened.png" alt="Not done icon" width="16"> shows an opened action.
-* <img src="https://raw.githubusercontent.com/MrCraftCod/Quest-Generator/master/src/main/resources/jfx/images/closed.png" alt="Not done icon" width="16"> shows a closed action.
+* <img src="https://raw.githubusercontent.com/RakSrinaNa/PEIP2---Quest-Generator/master/src/main/resources/jfx/images/opened.png" alt="Not done icon" width="16"> shows an opened action.
+* <img src="https://raw.githubusercontent.com/RakSrinaNa/PEIP2---Quest-Generator/master/src/main/resources/jfx/images/closed.png" alt="Not done icon" width="16"> shows a closed action.
 
 ## MenuBar
 The lower parts can be used to manipulate a bit the displayed data:
-* `Events frame` will bring you the [event frame](https://github.com/MrCraftCod/Quest-Generator/wiki/Event-frame) to simulate game events.
+* `Events frame` will bring you the [event frame](https://github.com/RakSrinaNa/PEIP2---Quest-Generator/wiki/Event-frame) to simulate game events.
 * `Reload quest` will generate a new quest and show it in the frame.
 * `Export` will export the current displayed quest as a picture in the same folder as the JAR file.
 * `Switch presentation mode` will change the presentation mode. Printing all the quest or only the actions done with the one need to be done.

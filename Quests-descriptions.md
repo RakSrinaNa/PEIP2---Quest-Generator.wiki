@@ -1,4 +1,4 @@
-Every sentence used to describe a strategy is defined in [`QuestSentences.properties`](https://github.com/MrCraftCod/Quest-Generator/blob/master/src/main/resources/properties/QuestSentences.properties).
+Every sentence used to describe a strategy is defined in [`QuestSentences.properties`](https://github.com/RakSrinaNa/PEIP2---Quest-Generator/blob/master/src/main/resources/properties/QuestSentences.properties).
 
 ***
 

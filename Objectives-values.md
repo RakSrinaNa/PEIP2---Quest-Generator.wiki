@@ -1,4 +1,4 @@
-Every element that can be used as an objective for an action is defined in [`strings.xml`](https://github.com/MrCraftCod/Quest-Generator/blob/master/src/main/resources/xmls/strings.xml).
+Every element that can be used as an objective for an action is defined in [`strings.xml`](https://github.com/RakSrinaNa/PEIP2---Quest-Generator/blob/master/src/main/resources/xmls/strings.xml).
 
 ***
 

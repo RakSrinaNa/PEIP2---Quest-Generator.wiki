@@ -1,4 +1,4 @@
-Every probability used to pick a random motivation is defined in [`MotivationsProbabilities.properties`](https://github.com/MrCraftCod/Quest-Generator/blob/master/src/main/resources/properties/MotivationsProbabilities.properties).
+Every probability used to pick a random motivation is defined in [`MotivationsProbabilities.properties`](https://github.com/RakSrinaNa/PEIP2---Quest-Generator/blob/master/src/main/resources/properties/MotivationsProbabilities.properties).
 
 ***
 
